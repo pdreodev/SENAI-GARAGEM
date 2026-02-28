@@ -8,6 +8,10 @@ public class Veiculo {
         this.modelo = modelo;
     }
 
+    public void acelerar(){
+        System.out.println("pocpocpocpocpoc estamos acelerando! pocpocpocpoc");
+
+    }
     public void ligar(){
         System.out.println("O veículo " + marca + " " + modelo + " ligou.");
     }
